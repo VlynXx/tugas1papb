@@ -38,8 +38,8 @@ fun HaloApp(nama: String) {
     ) {
         Text(text = teks, style = MaterialTheme.typography.titleLarge)
         Spacer(modifier = Modifier.height(16.dp))
-        Button(onClick = { teks = "Halo $nama" }) {
-            Text("Halo")
+        Button(onClick = { teks = "Halo, $nama" }) {
+            Text("Halo Pengguna")
         }
     }
 }
